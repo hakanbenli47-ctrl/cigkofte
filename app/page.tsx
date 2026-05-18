@@ -66,7 +66,7 @@ const menuGroups = [
   },
   {
     title: "Yan Ürünler",
-    items: ["Lavaş", "Marul", "Limon", "Nar Ekşisi", "Acı Sos", "Turşu"],
+    items: ["Lavaş", "Marul", "Limon", "Nar Ekşisi", "Turşu"],
   },
   {
     title: "İçecekler",
@@ -386,17 +386,17 @@ export default function Home() {
                 <div className="mt-3 space-y-2">
                   <div className="flex items-center justify-between border-b border-white/20 pb-2">
                     <span className="font-semibold">Hafta İçi</span>
-                    <span className="font-black">10:00 - 22:00</span>
+                    <span className="font-black">10:00 - 00:30</span>
                   </div>
 
                   <div className="flex items-center justify-between border-b border-white/20 pb-2">
                     <span className="font-semibold">Cumartesi</span>
-                    <span className="font-black">10:00 - 22:00</span>
+                    <span className="font-black">10:00 - 00:30</span>
                   </div>
 
                   <div className="flex items-center justify-between rounded-xl bg-[#e8f5d4] px-4 py-3 text-[#345c0d] shadow-lg">
                     <span className="font-black">Pazar</span>
-                    <span className="font-black">AÇIĞIZ • 10:00 - 22:00</span>
+                    <span className="font-black">AÇIĞIZ • 10:00 - 00:30</span>
                   </div>
                 </div>
               </div>
